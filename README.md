@@ -1,0 +1,2 @@
+# Majarul-store
+Friends 
